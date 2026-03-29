@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var choice = prompt("Welcome to Area Calculator!\n Please select your choice: \n1.rectangle \n2.square \n3.triangle \n4.circle \n5.parallelogram \n6.trapezoid")
+        if (choice == '1') {
+            var l = prompt("Enter the length of rectangle NOWW: ")
+            var b = prompt("Enter the breadth of rectangle NOWW: ")
+            var area = Number(l) * Number(b)
+            alert("The area of rectangle is " + area)
+        }
+        if (choice == '2') {
+            var s = prompt("Enter the side of square NOWW:")
+            var area = Number(s) * Number(s)
+            alert("The area of square is " + area)
+        }
+        if (choice == '3') {
+            var b = prompt("Enter the base of triangle NOWW:")
+            var h = prompt("Enter the height of triangle NOWW:")
+            var area = Number(b) * Number(h)/2
+            alert("the area of triangle is " + area)
+        }
+        if (choice == '4') {
+            var r = prompt("Enter the radius of circle NOWW:")
+            var area = 3.14 * Number(r) * Number(r)
+            alert("The area of circle is " + area)
+        }
+        if (choice == '5') {
+            var b = prompt("Enter the base of parallelogram NOWW:")
+            var h = prompt("Enter the height of parallelogram NOWW:")
+            var area = Number(b) * Number(h)
+            alert("The area of parallelogram is " + area)
+        }
+        if (choice == '6') {
+            var a = prompt("Enter the first base of trapezoid NOWW:")
+            var b = prompt("Enter the secound base of trapezoid NOWW:")
+            var h = prompt("Enter the height of trapeziod NOWW:")
+            var area = (Number(a) + Number(b)) * Number(h)/2
+            alert("The area of trapezoid is " + area)
+        }
+    </script>
+</body>
+</html>
